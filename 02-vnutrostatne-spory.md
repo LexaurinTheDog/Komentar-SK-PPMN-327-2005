@@ -18,6 +18,11 @@
 >
 > (2) Podmienky na poskytnutie právnej pomoci bez finančnej účasti podľa odseku 1 písm. a) a b) musí fyzická osoba spĺňať počas celého trvania poskytovania právnej pomoci.
 
+**Judikatúra (z miestnych zdrojov) — § 6**
+
+- <a name="jud-sk-142321"></a>*NS SR* [7Sžo/46/2016](https://www.nsud.sk/data/att/6f5/647732.656cba.pdf#page=8) — 2017-11-23, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžo-46-2016.md) · Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/327/20170301.html#paragraf-6) sa líši od znenia v komentári.
+  > „Odvolací súd konštatuje, že pre naplnenie požiadavky § 6 ods. 1 písm. b/ zákona č. 327/2005 Z.z. nestačí, že zrejmú bezúspešnosť sporu nemožno vylúčiť, ale je nevyhnutné, aby bezúspešnosť sporu žiadateľa bola tak jednoznačná, že je zrejmá už na základe zbežného posúdenia veci.“
+
 *Poznámka pod čiarou:* [2] § 2 zákona č. 601/2003 Z. z. o životnom minime a o zmene a doplnení niektorých zákonov v znení opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 372/2004 Z. z.
 
 Paragraf 6 ustanovuje podmienky najvýhodnejšieho režimu – právnej pomoci bez finančnej účasti oprávnenej osoby. Podmienky sú kumulatívne. Podľa písmena a) príjem nesmie presahovať 1,8-násobok sumy životného minima (zákon o životnom minime) a osoba si nemôže využívanie právnych služieb zabezpečiť svojím majetkom. Hranica 1,8-násobku je nižšia ako všeobecná hranica materiálnej núdze podľa § 4 písm. i) (2,1-násobok); pásmo medzi 1,8 a 2,1-násobkom je vyhradené pre pomoc s finančnou účasťou podľa § 6a. Výpočet príjmu a posúdenie majetku sa riadia § 7.
