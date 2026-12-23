@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 327/2005 Z. z. o poskytovaní právnej pomoci osobám v materiálnej núdzi
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Úvod:** Zákon o poskytovaní právnej pomoci osobám v materiálnej núdzi je základným predpisom slovenského systému štátom zabezpečovanej právnej pomoci. Zriaďuje Centrum právnej pomoci ako rozpočtovú organizáciu, ktorá o nároku rozhoduje a zároveň pomoc poskytuje — sama, prostredníctvom určených advokátov alebo určených mediátorov. Tento úvod opisuje systematiku zákona, členenie komentára a metódu jeho spracovania.
 
 ## Základné údaje
@@ -38,7 +40,7 @@ Každá jednotka obsahuje doslovné znenie ustanovenia, prípadné poznámky pod
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nebolo ručne upravované; odkazy v tvare [1], [1aab] a pod. sú poznámky pod čiarou zo zdroja. Výklad vychádza zo samotného textu zákona a jeho vnútornej systematiky, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie.** Iné predpisy sa uvádzajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou. Konsolidované znenie neobsahuje § 24f; jednotky komentára zodpovedajú ustanoveniam, ktoré sú v zdroji uvedené. Ak text obsahuje zjavnú písomnú chybu (napríklad „mimina“ v § 6b ods. 2), komentár na ňu pri príslušnom ustanovení upozorňuje.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a nebolo ručne upravované; odkazy v tvare [1], [1aab] a pod. sú poznámky pod čiarou zo zdroja. Výklad vychádza zo samotného textu zákona a jeho vnútornej systematiky, bez využitia komerčných právnych databáz. Iné predpisy sa uvádzajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou. Konsolidované znenie neobsahuje § 24f; jednotky komentára zodpovedajú ustanoveniam, ktoré sú v zdroji uvedené. Ak text obsahuje zjavnú písomnú chybu (napríklad „mimina“ v § 6b ods. 2), komentár na ňu pri príslušnom ustanovení upozorňuje.
 
 ## Licencia a výhrada
 
