@@ -18,11 +18,6 @@
 >
 > (2) Podmienky na poskytnutie právnej pomoci bez finančnej účasti podľa odseku 1 písm. a) a b) musí fyzická osoba spĺňať počas celého trvania poskytovania právnej pomoci.
 
-**Judikatúra (z miestnych zdrojov) — § 6**
-
-- <a name="jud-sk-142321"></a>*NS SR* [7Sžo/46/2016](https://www.nsud.sk/data/att/6f5/647732.656cba.pdf#page=8) — 2017-11-23, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžo-46-2016.md) · Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/327/20170301.html#paragraf-6) sa líši od znenia v komentári.
-  > „Odvolací súd konštatuje, že pre naplnenie požiadavky § 6 ods. 1 písm. b/ zákona č. 327/2005 Z.z. nestačí, že zrejmú bezúspešnosť sporu nemožno vylúčiť, ale je nevyhnutné, aby bezúspešnosť sporu žiadateľa bola tak jednoznačná, že je zrejmá už na základe zbežného posúdenia veci.“
-
 *Poznámka pod čiarou:* [2] § 2 zákona č. 601/2003 Z. z. o životnom minime a o zmene a doplnení niektorých zákonov v znení opatrenia Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky č. 372/2004 Z. z.
 
 Paragraf 6 ustanovuje podmienky najvýhodnejšieho režimu – právnej pomoci bez finančnej účasti oprávnenej osoby. Podmienky sú kumulatívne. Podľa písmena a) príjem nesmie presahovať 1,8-násobok sumy životného minima (zákon o životnom minime) a osoba si nemôže využívanie právnych služieb zabezpečiť svojím majetkom. Hranica 1,8-násobku je nižšia ako všeobecná hranica materiálnej núdze podľa § 4 písm. i) (2,1-násobok); pásmo medzi 1,8 a 2,1-násobkom je vyhradené pre pomoc s finančnou účasťou podľa § 6a. Výpočet príjmu a posúdenie majetku sa riadia § 7.
@@ -32,6 +27,13 @@ Písmeno b) vyžaduje, aby nešlo o zrejmú bezúspešnosť sporu; kritériá uv
 Odsek 2 zdôrazňuje, že príjmová a majetková podmienka a podmienka neexistencie zrejmej bezúspešnosti musia byť splnené počas celého trvania poskytovania pomoci, nielen v čase rozhodovania. Hodnota sporu sa naopak posudzuje k začiatku. Trvanie podmienok kontroluje centrum pravidelným prehodnocovaním (§ 7 ods. 8), oznamovacou povinnosťou oprávnenej osoby (§ 13 ods. 1) a výzvami (§ 13 ods. 3); ich odpadnutie je dôvodom na odňatie pomoci (§ 14 ods. 1 písm. b) a g)).
 
 Príklad: Žiadateľ s príjmom 1,5-násobku životného minima žaluje o vrátenie pôžičky v sume, ktorá je nižšia než 2,1-násobok životného minima. Hoci je v materiálnej núdzi, nárok podľa § 6 mu nevznikne pre nízku hodnotu sporu; centrum mu však môže poskytnúť poradenstvo podľa § 5b ods. 5.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/16/2023](https://obcan.justice.sk/content/public/item/416c1ea0-9b57-4039-8e00-7fe0cb1ca28d) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-16-2023.md)
+  > „Za plne opodstatnené a legitímne potom treba považovať napríklad oprávnenie správneho orgánu, aby skúmal, či v konkrétnom prípade nejde u žiadateľa o zneužitie práva, alebo či už zo skutkových tvrdení žiadateľa, bez potreby vykonávania dokazovania, nie je nepochybné, že jeho návrhu nemožno vyhovieť, napríklad v prípade zániku práva uplynutím času, dôkaznej núdze a podobne. Za účelom odbremenenia súdov napríklad od tzv. šikanóznych a bagateľných návrhov zákon č. 327/2005 Z. z. ustanovením § 8 žalovanému zveril právomoc tieto návrhy „eliminovať“ v podobe vydávaní negatívnych rozhodnutí o nepriznaní nároku na poskytnutie právnej pomoci, a to z dôvodu nesplnenia jednej z kumulatívnych podmienok priznania tohto nároku (§ 6 ods. 1 zákona č. 327/2005 Z. z.).“
+- *NSS SR* [1Svk/3/2023](https://obcan.justice.sk/content/public/item/ec54053b-573b-4519-a458-29c49e0cc9ff) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-3-2023.md)
+  > „K otázke posudzovania zrejmej bezúspešnosti sporu odporcom zaujal názor aj Ústavný súd Slovenskej republiky vo svojom rozhodnutí sp. zn. II. ÚS 253/2013-24 z 25. apríla 2013, v ktorom konštatoval, že „Posudzovanie zrejmej bezúspešnosti sporu zo strany Centra právnej pomoci podľa § 6 ods. 1 písm. b/ zákona č. 327/2005 Z. z. je pritom len posúdením splnenia jednej zo zákonných podmienok na poskytnutie právnej pomoci podľa ustanovení toho osobitného právneho predpisu, ide len o formálne preskúmanie odôvodnenosti návrhu žiadateľa o poskytnutie právnej pomoci ako osoby v materiálnej núdzi, čo v žiadnom prípade nie je možné stotožniť s právnym posúdením úspechu alebo neúspechu sťažovateľa v merite veci, čo výlučne patrí do právomoci všeobecného súdu, ktorý vo veci koná.“
 
 ### § 6a — Podmienky na poskytnutie právnej pomoci s finančnou účasťou
 
@@ -59,6 +61,12 @@ Podľa odseku 3 výšku finančnej účasti pre konanie na súde prvého alebo v
 
 Odsek 4 určuje, komu sa platí – advokátovi, mediátorovi alebo centru podľa toho, kto pomoc poskytuje. Povinnosť zaniká splnením a pri zmene v osobe advokáta alebo mediátora podľa § 5d ods. 2 sa nemusí platiť opätovne. Uhradená finančná účasť sa zohľadňuje pri prechode pohľadávky na náhradu trov konania na advokáta a pri úhrade odmeny centrom (§ 15 ods. 1 a 3). Neuhradenie finančnej účasti, ktoré advokát alebo mediátor oznámi centru, je dôvodom na odňatie pomoci (§ 14 ods. 1 písm. f)).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/1/2017](https://obcan.justice.sk/content/public/item/36794b4f-18f9-4a82-9f9e-8cccf856bda8) — 31. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-1-2017.md)
+  > „Odvolací súd dáva do pozornosti navrhovateľa, že odporca ako príslušný správny orgán, za účelom rozhodnutia o nároku fyzickej osoby na poskytnutie právnej pomoci musí skúmať splnenie všetkých zákonných podmienok ustanovených v právnej norme § 6 ods. 1, resp. § 6a ods. 1 zákona č. 327/2005 Z. z. a teda musí sa zaoberať aj otázkou sociálneho a materiálneho stavu žiadateľa (a spoločne posudzovaných osôb) ako jednej zo zákonných podmienok na poskytnutie právnej pomoci bez finančnej účasti, pretože bez splnenia tejto podmienky, nemožno žiadaný nárok na poskytnutie právnej pomoci priznať, hoci žiadateľ ďalšie dve podmienky splnil (§ 6 ods. 1 písm. b/ a písm. c/).“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 6a ods. 1 s inými príjmovými hranicami (1,4- až 1,6-násobok životného minima) a inou výškou finančnej účasti (20 % trov právneho zastúpenia).
+
 ### § 6b
 
 **Znenie predpisu:**
@@ -82,6 +90,12 @@ Odsek 3 usmerňuje správnu úvahu. Centrum prihliada najmä na skutkový stav a
 Odsek 4 upravuje dôkazné bremeno žiadateľa a limituje spracúvanie dokladov. Žiadateľ predkladá nevyhnutné doklady o sociálnej a ekonomickej situácii a ďalšie doklady o odôvodnenosti pomoci. Centrum spracúva doklady len v rozsahu nevyhnutnom na posúdenie nároku a za mesiac podania žiadosti s prihliadnutím na šesť predchádzajúcich mesiacov (zhodne s § 7 ods. 6); to platí aj pri prehodnotení nároku.
 
 Príklad: Osamelá matka s príjmom 3-násobku životného minima čelí žalobe o vypratanie bytu. Hoci nie je v materiálnej núdzi, centrum jej s ohľadom na ohrozenie stratou bývania môže poskytnúť pomoc s 35 % finančnou účasťou podľa odseku 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sžk/23/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 15. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžk-23-2021.md)
+  > „V tejto súvislosti kasačný súd v ďalšom konštatuje, že v ustanovení § 6b zákona č. 327/ 2005 Z.z. zákonodarca zakotvil oprávnenie žalovaného zvážiť poskytnutie bezplatnej právnej pomoci, resp. právnej pomoci s finančnou účasťou žiadateľa aj v prípadoch, ktoré prekračujú stanovené hranice podmienok upravených v § 6 a § 6a tohto zákona. Priznanie právnej pomoci na základe ustanovenia § 6b zákona je viazané na podmienky tam uvedené, pričom aj v situácii, keď tieto podmienky nastanú, vždy zostáva na vôli a posúdení správneho orgánu, či právnu pomoc na základe tohto ustanovenia žiadateľovi poskytne. Zákon tak správnemu orgánu zveril, aby sám v rámci voľnej úvahy rozhodol o poskytnutí právnej pomoci v tých prípadoch, kde je to primerané okolnostiam žiadanej právnej pomoci.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 6b; aktuálne znenie ods. 2 ustanovuje príjmové pásmo 2,1- až 4,7-násobku životného minima s finančnou účasťou 35 % a ods. 3 kritériá, na ktoré centrum prihliada.
 
 ### § 7 — Posudzovanie materiálnej núdze
 
@@ -305,6 +319,14 @@ Odsek 6 určuje rozhodné obdobie – kalendárny mesiac podania žiadosti s pri
 
 Príklad: Žiadateľka žije s druhom, ktorého žaluje o vydanie bezdôvodného obohatenia. Druh je síce osobou žijúcou s ňou v domácnosti, no je jej protistranou, preto sa jeho príjem podľa odseku 5 do jej príjmu nezapočíta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [19SVs/6/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-19SVs-6-2024.md)
+  > „Napriek tomu s nimi zákon č. 327/2005 Z. z. počíta a považuje ich za príjmy na účely testovania materiálnej núdze. Pritom z neho nemožno zistiť zmysluplný účel, kvôli ktorému by chcel znevýhodniť poberateľov práve týchto príjmov v porovnaní s poberateľmi stabilne nízkeho príjmu, hoci jeho celková výška v posudzovanom období by mohla byť rovnaká.“
+  >
+  > „Zo všetkých uvedených dôvodov dospel veľký senát kasačného súdu k záveru, že ustanovenie § 7 ods. 4 zákona č. 327/2005 Z. z. sa musí vykladať tak, že sa najskôr podľa § 7 tohto zákona zistí celý príjem za uvedené obdobie, následne sa zistí časť tohto príjmu pripadajúca v priemere na jeden kalendárny mesiac tohto obdobia a tá sa porovná s hranicou 1,6 násobku životného minima podľa § 4 ods. 1 písm. i) (prípadne 1,4 násobku na účely § 6b) uvedeného zákona.“
+  *Poznámka:* Veľký senát vykladal § 7 ods. 4 v staršom znení; obdobie zisťovania príjmu a jeho prehodnocovanie upravuje teraz § 7 ods. 6 a 8 a príjmové hranice ustanovujú § 6 až 6b inými násobkami životného minima.
+
 ### § 8 — Zrejmá bezúspešnosť sporu a šikanózny výkon práva
 
 **Znenie predpisu:**
@@ -320,6 +342,15 @@ Odsek 2 umožňuje centru vo výnimočných prípadoch nepriznať nárok, najmä
 Zrejmá bezúspešnosť nie je len vstupnou podmienkou. Ak sa vec stane zrejme bezúspešnou počas poskytovania pomoci, je to dôvod na odňatie pomoci (§ 14 ods. 1 písm. g)). V azylových a cudzineckých veciach sú hľadiská zrejmej bezúspešnosti upravené osobitne (§ 24a ods. 2, § 24c ods. 2).
 
 Príklad: Žiadateľ chce žalovať o zaplatenie pohľadávky splatnej pred dvanástimi rokmi a dlžník už v predžalobnej výzve namietol premlčanie. Centrum môže dospieť k záveru o zrejmej bezúspešnosti sporu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/24/2023](https://obcan.justice.sk/content/public/item/7504275e-17b7-4639-b147-0475f3409884) — 24. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-24-2023.md)
+  > „Pri aplikácii § 138 O.s.p. všeobecné súdy judikovali, že o zrejmú bezúspešnosť ide najmä vtedy, ak už zo skutkových tvrdení žiadateľa je nepochybné, že mu vo veci nemôže byť vyhovené.“
+  >
+  > „Z uvedeného vyplýva tiež obmedzenie práva na bezplatnú právnu pomoc - požiadavka ustanovená ako v § 6 ods. 1 písm. b/ zákona č. 327/ 2005 Z. z., ako aj v § 138 O.s.p. (v aktuálne platnom a účinnom § 166 Správneho súdneho poriadku sa na priznanie oslobodenia od súdnych poplatkov nevyžaduje skúmanie zrejmej bezúspešnosti sporu), aby spor, pre ktorý sa žiada poskytnutie právnej pomoci, nebol zrejme bezúspešným sporom. Takým je i spor, v ktorom je právo uplatňované iným než zákonom ustanoveným spôsobom, alebo spor, v ktorom zo skutkových tvrdení (popísania udalostí, ktoré viedli k sporu) je „na prvý pohľad“ zrejmé, že tu nie je tvrdené právo.“
+- *NSS SR* [7Svk/6/2023](https://www.nssud.sk/rozhodovacia-cinnost/) — 31. 5. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-6-2023.md)
+  > „Žalovaný vo svojom rozhodnutí necitoval ustálenú judikatúru ústavného súdu, ktorá by považovala za ústavne konformný taký výklad, že zánik splnomocnenia počas dovolacieho konania tiež vedie k odmietnutiu dovolania. Žalovaný tak nemohol jednoznačne ustáliť, že podmienky na odmietnutie dovolania žalobcu boli celkom zjavne splnené. V dôsledku toho tak nebolo možné celkom jednoznačne dospieť k záveru, že ústavná sťažnosť žalobcu proti tomuto uzneseniu by bola zrejme bezúspešným uplatňovaním práva v zmysle § 6 ods. 1 písm. b) a § 8 zákona č. 327/2005 Z. z.“
 
 ### § 9 — Predbežná konzultácia
 
@@ -350,6 +381,11 @@ Odsek 2 určuje jej účel: vysvetliť podmienky nároku, oboznámiť sa s príp
 Odsek 3 obsahuje ochrannú povinnosť: ak hrozí zmeškanie lehoty, centrum alebo advokát musí upozorniť na možnosť predbežného poskytnutia právnej pomoci podľa § 11. Ide o dôležitý mechanizmus, pretože konanie o nároku môže trvať až 30 dní (§ 10 ods. 5).
 
 Odseky 4 a 5 upravujú poplatok 6 eur. Centrum ho odpustí obligatórne, ak ide len o pomoc s vyplnením žiadosti alebo vysvetlenie podmienok nároku, a fakultatívne v iných prípadoch hodných osobitného zreteľa. Poplatok vybraný centrom je príjmom štátneho rozpočtu, poplatok vybraný advokátom je jeho príjmom. Žiadateľ je povinný aj pri predbežnej konzultácii uvádzať úplné a pravdivé údaje (§ 10 ods. 4).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/11/2025](https://obcan.justice.sk/content/public/item/f191b3a0-5a3f-49a6-9dce-de6231d194a5) — 28. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-11-2025.md)
+  > „Ak žiadateľka uviedla konkrétny spôsob, akým chce uplatniť svoje právo, sťažovateľ ako správny orgán musí vychádzať z tohto vymedzenia a nemôže v rozhodnutí o tejto žiadosti žiadateľa rozhodnúť o priznaní nároku na právnu pomoc v inej právnej veci. Ak by žiadateľka vymedzila svoju žiadosť len opisom skutkových okolností sporu a výsledku, ktorý chce dosiahnuť, vtedy by žalovaný mal priestor posúdiť právnu vec širšie preskúmaním možností, aké môže žiadateľka v danej veci zvoliť. Napokon, ako uviedol aj žalovaný, žiadateľ o priznanie nároku na právnu pomoc, má možnosť využiť predbežnú konzultáciu podľa § 9 zákona č. 327/2005 Z. z., ktorej účelom je práve poskytnutie základnej právnej rady. Rozhodovanie o už uplatnenom nároku na právnu pomoc, však uvedené nahrádzať nemôže.“
 
 ### § 9a
 
@@ -401,6 +437,15 @@ Odsek 7 umožňuje centru odmietnuť opätovné priznanie nároku osobe, ktorej 
 
 Príklad: Oprávnená osoba prehrá spor na odvolacom súde a chce podať dovolanie. Pôvodné rozhodnutie centra sa na dovolacie konanie nevzťahuje; musí podať novú žiadosť a centrum opätovne posúdi podmienky vrátane zrejmej bezúspešnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžk/28/2017](https://www.nsud.sk/data/att/ebf/529583.d71ece.pdf) — 21. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-28-2017.md)
+  > „Nakoľko žiadosť žalobkyne nebola úplná (§ 10 ods. 1 zákona č. 327/2005 Z.z.), keď žalobkyňa (hoci aj z objektívnych dôvodov) nedoložila k žiadosti doklad o výške jej príjmu za mesiac august 2016, vyplateného v septembri 2016, ktorý doklad bol potrebný pre rozhodnutie žalovaného v predmetnej veci (§ 7 ods. 4 zákona č. 327/2005 Z.z.), žalovaný postupoval v súlade so zákonom, keď rozhodnutím z 08.09.2016 konanie podľa § 29 správneho poriadku prerušil a žalobkyňu vyzval na doručenie tohto potvrdenia.“
+  >
+  > „V zmysle § 10 ods. 5 zákona č. 327/2005 Z.z. centrum rozhodne o žiadosti do 30 dní od doručenia žiadosti, ktorá spĺňa náležitosti podľa odseku 1. Lehota na rozhodnutie o žiadosti žalobkyne teda začala žalovanému plynúť dňa 23.09.2016 (§ 27 ods. 2 prvá veta správneho poriadku).“
+- *NSS SR* [10Sžk/2/2021](https://obcan.justice.sk/content/public/item/8a8f06e7-6da3-4a1f-8d71-6bff32e6ad47) — 27. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-2-2021.md)
+  > „Podľa konštantnej judikatúry Najvyššieho súdu Slovenskej republiky je v súlade so zákonom, ak žalovaný pri rozhodovaní o opätovnej žiadosti na poskytovanie právnej pomoci posúdi nárok žalobcu aj podľa ustanovenia § 10 ods. 7 zák. č. 327/2005 Z.z., aplikujúc správnu úvahu. Nie je mu to možné vyčítať, resp. stanoviť, že postupoval v rozpore so zákonom. Vzhľadom na skutočnosť, že žalobkyňa sama z vlastnej vôle vypovedala plnomocenstvo určenému advokátovi, žalovaný vyvodil správny právny záver, s ktorým sa stotožnil ako krajský, tak aj kasačný súd (rovnako napr. rozsudok NSSR sp. zn. 4Sžo/62/2016).“
+
 ### § 11 — Predbežné poskytnutie právnej pomoci
 
 **Znenie predpisu:**
@@ -420,6 +465,15 @@ Pri predbežnom poskytnutí centrum podmienky nároku podrobne neskúma; rozhodu
 Proti rozhodnutiu o predbežnom poskytnutí nie je prípustný opravný prostriedok. Formu predbežnej pomoci zvyčajne zabezpečuje centrum samo (§ 5b ods. 3 a 5).
 
 Príklad: Žiadateľovi bol doručený rozsudok a lehota na odvolanie uplynie o päť dní. Spolu so žiadosťou požiada o predbežné poskytnutie pomoci; centrum podá aspoň blanketové odvolanie a o nároku rozhodne neskôr. Ak sa ukáže, že žiadateľ má príjem nad zákonnými hranicami, centrum mu môže vyúčtovať odmenu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžk/6/2018](https://obcan.justice.sk/content/public/item/1fe12731-63ce-40f6-b115-cd0e21aac33a) — 20. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-6-2018.md)
+  > „Vychádzajúc zo skutkových zistení vyplývajúce z predloženého spisového materiálu najvyšší súd zhodne ako správny súd dospel k záveru, že žalovaný“
+  >
+  > „postupoval vecne a právne správne, pretože žalobkyňa ako žiadateľka ničím nepreukázala, že by jej hrozilo zmeškanie nejakej lehoty a mohla by jej tak vzniknúť ujma na právach tak, ako to predpokladá citované zákonné ustanovenie.“
+- *NS SR* [5Sžk/36/2019](https://obcan.justice.sk/content/public/item/33d8f425-1975-4394-9b39-7f7aa56bf294) — 16. 12. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžk-36-2019.md)
+  > „Pokiaľ ide o rozhodnutie … ktorým žalovaný sťažovateľke podľa § 11 zákona č. 327/2005 Z. z. predbežne nepriznal nárok na poskytnutie právnej pomoci, kasačný súd poukazuje na to, že podľa § 7 písm. e/ SSP správne súdy nepreskúmavajú rozhodnutia orgánov verejnej správy a opatrenia orgánov verejnej správy predbežnej, procesnej alebo poriadkovej povahy, ak nemohli mať za následok ujmu na subjektívnych právach účastníka konania. 55. Pod predbežným rozhodnutím si možno predstaviť také rozhodnutie, ktoré predbežne v rámci prebiehajúceho administratívneho konania alebo na určitú dobu upravuje práva, právom chránené záujmy alebo povinnosti účastníkov konania alebo i určitú vec slúžiacu ako podklad pre rozhodnutie alebo opatrenie vo veci samej“
 
 #### Poskytovanie právnej pomoci
 
@@ -467,6 +521,13 @@ Odsek 3 ukladá advokátovi informovať centrum bez zbytočného odkladu o výsl
 
 Odseky 4 a 5 upravujú odmenu. Určenému advokátovi patrí odmena podľa vyhlášky o odmenách a náhradách advokátov (poznámka odkazuje na jej § 14a a 14b), pri úhrade sa postupuje podľa § 15; uplatňuje sa povinne cez informačný systém centra (§ 24j ods. 10). Ak zastupuje centrum (§ 5b ods. 3), patrí mu náhrada výdavkov vrátane odmeny a primerane sa použije pravidlo o prechode pohľadávky na náhradu trov (§ 15 ods. 1).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/109/2015](https://obcan.justice.sk/content/public/item/4769583f-7002-4b3b-84d1-33913a8eeab6) — 26. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-109-2015.md)
+  > „Najvyšší súd zhodne so závermi krajského súdu konštatuje, že konanie navrhovateľky, keď po troch dňoch od uzavretia dohody s advokátkou odvolala udelené plnomocenstvo, nemožno posúdiť inak ako svojvoľné a unáhlené bez relevantných skutkových okolností, ktoré by mohli svedčiť o nečinnosti advokátky. Tvrdenia navrhovateľky o pasívnom, resp. negatívnom prístupe advokátky k právnej veci, v ktorej mala navrhovateľku zastupovať, sú subjektívnymi názormi navrhovateľky, ktoré nemajú oporu v žiadnych relevantných skutočnostiach. Svojvoľným odvolaním plnomocensva navrhovateľka neumožnila určenej advokátke konať v jej prospech a brániť práva navrhovateľky v dovolacom konaní.“
+- *NS SR* [5Sžo/49/2015](https://obcan.justice.sk/content/public/item/fc9dddda-4474-4e20-893f-13b605bd6bda) — 29. 6. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-49-2015.md)
+  > „Žiadna právna úprava nesplnomocňuje súd, aby v prípade, že rozhoduje na základe úspechu v konaní priznal účastníkovi zastúpeného advokátom trovy právneho zastúpenia, postupoval pri výpočte výšky odmeny podľa ustanovení zákona č. 327/2005 Z.z.. Takáto situácia prichádza do úvahy len v prípade, keď oprávnenej osobe nebola súdom priznaná náhrada trov právneho zastúpenia voči protistrane a centrum právnej pomoci je v danom prípade zaviazané hradiť trovy advokáta; pri výpočte výšky odmeny, ktorú mu prizná postupuje v súlade s ust. § 12 ods. 4, § 15 ods. 2 zákona č. 327/2005 Z.z. v spojení s § 14a a 14b vyhlášky č. 655/2004 Z.z.“
+
 ### § 13 — Povinnosti oprávnenej osoby
 
 **Znenie predpisu:**
@@ -484,6 +545,11 @@ Odsek 2 ukladá povinnosť poskytovať potrebnú súčinnosť centru, určenému
 Odsek 3 upravuje preukazovanie trvania nároku na výzvu centra – v lehote ôsmich dní od doručenia výzvy, ak centrum neurčí dlhšiu lehotu. Výzva musí obsahovať upozornenie na následky podľa § 14 a § 14a. Bez takého upozornenia nemožno odňatie pomoci alebo povinnosť vrátiť náklady oprieť o nesplnenie výzvy. Využíva sa najmä pri pravidelnom prehodnocovaní podľa § 7 ods. 8.
 
 Porušenie povinností podľa odsekov 1 a 3 je samostatným dôvodom na odňatie pomoci (§ 14 ods. 1 písm. e)).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/104/2015](https://obcan.justice.sk/content/public/item/c67801a0-4c9d-4672-b1d9-945bf5dc5a7d) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-104-2015.md)
+  > „Najvyšší súd dodáva, že určený advokát vo vzťahu k Centru právnej pomoci má zákonné povinnosti podľa § 12 ods. 3 zákona č. 327/2005 Z.z. a navrhovateľka má zákonné povinnosti podľa ustanovenia § 13 ods. 3 zákona č. 327/2005 Z.z. (výzva Centra právnej pomoci z 9. januára 2013 zaslaná navrhovateľke). Navrhovateľka bola povinná pri prehodnotení príjmovej a majetkovej situácie preukázať skutočnosti na trvanie nároku a zároveň bola upozornená na následok podľa § 14 ods. 1 písm. e/ v spojení s § 14a citovaného zákona v prípade nepreukázania skutočnosti na trvanie nároku.“
 
 ### § 14 — Odňatie poskytovania právnej pomoci
 
@@ -516,6 +582,16 @@ Odsek 2 vylučuje opravný prostriedok, pripúšťa však správnu žalobu do 15
 Následky odňatia sú viacvrstvové: pomoc končí, pri dôvodoch podľa písm. d) vzniká povinnosť vrátiť náklady (§ 14a ods. 1) a centrum môže v budúcnosti odmietnuť opätovne priznať nárok (§ 10 ods. 7).
 
 Príklad: Oprávnená osoba trvá na tom, aby advokát vzniesol námietku, ktorú advokát považuje za právne neudržateľnú, a sama podá do súdneho spisu podanie bez jeho vedomia. Centrum rozhodne o odňatí pomoci podľa písmena a); správna žaloba nebude mať odkladný účinok.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžk/25/2021](https://obcan.justice.sk/content/public/item/8846ba68-6943-4022-a265-e4f1697f0c1e) — 19. 7. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-25-2021.md)
+  > „Ak už raz boli majetkové pomery žalobcu preukázané s výsledkom, že ten sa nachádza v materiálnej núdzi, nemožno tieto závery (aj keď s odstupom času) meniť len v dôsledku indícií, podľa ktorých sa sťažovateľovi javí, že sa jeho majetkové pomery zmenili. 30. Prijatím záveru o správnosti postupu sťažovateľa by sa za správny označil taký postup, ktorý by mal za následok odňatie poskytovania právnej pomoci oprávnenej osobe už iba na základe podnetu, o ktorom sa sťažovateľ domnieva, že je dôvodný a to bez skutočného šetrenia majetkových pomerov.“
+- *NS SR* [8Sžk/33/2020](https://obcan.justice.sk/content/public/item/33f5d811-1fec-4fa3-abea-cb729d4833a3) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžk-33-2020.md)
+  > „Pre úplnosť kasačný súd dodáva, že ani poučenie o priznaní nároku na poskytovaní právnej pomoci doručené žalovanému spolu s priznaním nároku na poskytovanie právnej pomoci, v ktorom žalovaný upozornil, že v prípade ak do troch mesiacov od vydania právoplatného rozhodnutia na poskytovanie právnej pomoci neuzavrie s určeným advokátom dohodu alebo neudelí určenému advokátovi plnú moc a nejde o prípad preukázanej nečinnosti určeného advokáta, alebo jeho vzťahu k protistrane, žalovaný v zmysle ust. § 14 ods. 1 písm. c/ zákona č. 327/2005 Z. z. rozhodne o odňatí poskytovania právnej pomoci, nezbavuje žalovaného zákonnej povinnosti vyplývajúcej mu z § 33 ods. 2 Správneho poriadku.“
+  >
+  > „Centrum právnej pomoci nemôže hľadieť, kto je na druhej strane a musí pristupovať ku všetkým oprávneným osobám rovnako, len takým spôsobom zaručí efektívny prístup právnej pomoci všetkým fyzickými osobám, ktoré sa ocitli v materiálnej núdzi bez rozdielu.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 14 ods. 1 písm. c), podľa ktorého lehota na uzavretie dohody alebo udelenie plnomocenstva bola tri mesiace od vydania rozhodnutia; aktuálne ide o 30 dní od právoplatnosti rozhodnutia.
 
 ### § 14a
 
@@ -564,3 +640,8 @@ Odsek 2 rieši situáciu, keď náhrada trov právneho zastúpenia priznaná neb
 Odsek 3 chráni advokáta pred rizikom nevymožiteľnosti: ak preukáže, že pohľadávku na náhradu trov od povinnej osoby preukázateľne nevymohol, môže požiadať centrum o úhradu odmeny zníženej o finančnú účasť. Odsek 4 ukladá advokátovi uplatniť odmenu v centre do jedného roka od vzniku rozhodujúcej skutočnosti; uplatnenie prebieha cez informačný systém centra (§ 24j ods. 10).
 
 Príklad: Oprávnená osoba vyhrá spor a súd jej prizná náhradu trov, protistrana je však nemajetná. Advokát najprv vymáha postúpenú pohľadávku; ak sa vymáhanie preukázateľne nepodarí, požiada centrum o úhradu odmeny, a to do jedného roka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/32/2016](https://obcan.justice.sk/content/public/item/9bef1532-011e-49cb-aafd-14ae456addaf) — 12. 7. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-32-2016.md)
+  > „V zmysle § 15 ods. 2 zákona č. 327/2005 Z. z. je pre rozhodovanie žalovaného rozhodujúce, či súd oprávnenej osobe, zastúpenej ustanoveným advokátom, priznal náhradu trov konania. V prípade, ak tejto osobe náhrada trov právneho zastúpenia nebola priznaná, advokátovi (pri splnení podmienok uvedených v citovanom ustanovení) prizná centrum odmenu za právne zastupovanie podľa § 14a a § 14b vyhlášky č. 655/2004 Z. z. Ako už Najvyšší súd Slovenskej republiky uviedol, novelou Občianskeho súdneho poriadku účinnou od 01.01.2010 súdy stratili právomoc rozhodovať o odmene advokáta ustanoveného súdom a táto právomoc prešla na Centrum právnej pomoci, ktoré o odmene rozhoduje postupom podľa § 15 zákona č. 327/2005 Z. z. a podľa tretej hlavy druhej časti vyhlášky č. 655/2004 Z. z., na základe ktorej sa ustanovenému advokátovi za zastupovanie osoby v materiálnej núdzi priznáva paušálna odmena za konanie ako celok a nie odmena za jednotlivé úkony právnej služby podľa druhej hlavy druhej časti vyhlášky č. 655/2004 Z. z.“

@@ -1,7 +1,5 @@
 # Komentár k zákonu č. 327/2005 Z. z. o poskytovaní právnej pomoci osobám v materiálnej núdzi
 
-[Výber z judikatúry NS SR](judikatura/README.md)
-
 Odborný komentár k slovenskému zákonu o poskytovaní právnej pomoci osobám v materiálnej núdzi (úplný názov: zákon č. 327/2005 Z. z. o poskytovaní právnej pomoci osobám v materiálnej núdzi a o zmene a doplnení zákona č. 586/2003 Z. z. o advokácii a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov v znení zákona č. 8/2005 Z. z.). Zákon zriaďuje Centrum právnej pomoci a upravuje podmienky, za ktorých štát zabezpečuje a financuje právne poradenstvo, zastupovanie advokátom, mediáciu a súvisiace náklady pre fyzické osoby, ktoré si právne služby nemôžu dovoliť.
 
 Komentár obsahuje **55 jednotiek** (§ 1 – § 27 článku I vrátane písmenných vsuviek, novelizačný článok II, článok III o účinnosti a prílohu so zoznamom preberaných aktov EÚ), rozdelených do **3 kapitol**, s doslovným znením každého ustanovenia a jeho vecným výkladom.
@@ -23,7 +21,11 @@ Prehľad kapitol je v [INDEX.md](INDEX.md). Systematika zákona, členenie komen
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (Ministerstvo spravodlivosti Slovenskej republiky) — konsolidované znenie účinné od 12. 6. 2026; integrita stiahnutého zdroja je zaznamenaná kontrolným súčtom SHA-256. Znenie sa necituje skrátene ani s elipsami a poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a vnútorných odkazov a nevyužíva komerčné právne databázy. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. Príklady v komentári sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (Ministerstvo spravodlivosti Slovenskej republiky) — konsolidované znenie účinné od 12. 6. 2026; integrita stiahnutého zdroja je zaznamenaná kontrolným súčtom SHA-256. Znenie sa necituje skrátene ani s elipsami a poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a vnútorných odkazov a nevyužíva komerčné právne databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára; iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. Príklady v komentári sú fiktívne a slúžia len na ilustráciu.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia a výhrada
 

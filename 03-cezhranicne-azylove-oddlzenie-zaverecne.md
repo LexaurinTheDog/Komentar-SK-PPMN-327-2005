@@ -330,6 +330,14 @@ Odsek 8 rieši situáciu, keď je žiadateľ, ktorý sa správnou žalobou podľ
 
 Príklad: Štátny príslušník tretej krajiny je umiestnený v zariadení, v ktorom sa vykonáva zaistenie. Požiada o pomoc priamo v zariadení; to žiadosť bezodkladne doručí centru. Centrum podá správnu žalobu proti rozhodnutiu o zaistení bez skúmania vyhliadok na úspech, a ak cudzinec nemal povolený pobyt, ani bez skúmania jeho príjmu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Szak/12/2020](https://www.nsud.sk/data/att/dd5/506379.6be759.pdf) — 8. 12. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Szak-12-2020.md)
+  > „Poskytovanie právnej pomoci v konaní o zaistení je osobitne upravené v § 24c zákona č. 327/2005 Z.z., v zmysle ktorého je plnomocenstvo súčasťou žiadosti o poskytnutie právnej pomoci.“
+  >
+  > „Z § 24c ods. 4 prvej vety zákona č. 327/2005 Z.z. vyplýva pre Centrum povinnosť vykonať neodkladné úkony právnej pomoci, najmä podá opravný prostriedok, a to aj v prípade, ak žiadosť nie je úplná. Zmienená neúplnosť nie je v zákone bližšie špecifikovaná a preto je uvedené nutné vykladať ako akýkoľvek nedostatok žiadosti (a teda aj ako nevyplnenú časť E žiadosti - splnomocnenie), ktorý neznemožňuje aspoň identifikáciu právnej veci, v ktorej bolo o poskytnutie právnej pomoci požiadané.“
+  *Poznámka:* Rozhodnutie cituje § 24c ods. 4 v staršom číslovaní; povinnosť centra vykonať neodkladné úkony aj pri neúplnej žiadosti je v aktuálnom znení v § 24c ods. 5.
+
 ### § 24d
 
 **Znenie predpisu:**
@@ -361,6 +369,17 @@ Podľa odseku 1 centrum rozhoduje o nárokoch advokáta podľa druhej časti dru
 Odsek 2 určuje rozsah: centrum prizná náhradu trov právneho zastúpenia v rozsahu úkonov potrebných na účelné uplatňovanie alebo bránenie práva proti účastníkovi, ktorý nemal úspech. Kritérium účelnosti zodpovedá pravidlám o náhrade trov konania.
 
 Podľa odseku 3 centrum rozhoduje na písomnú žiadosť advokáta a na základe vyúčtovania predloženého súdu; súd, ktorý vo veci rozhodoval, poskytne vyúčtovanie a potrebnú súčinnosť. Vzhľadom na dátum, ku ktorému sa úprava viaže, má ustanovenie v súčasnosti obmedzený praktický význam.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/56/2015](https://obcan.justice.sk/content/public/item/3967427d-6c7b-4885-af66-6536d1c38a87) — 1. 3. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-56-2015.md)
+  > „Jedinou výnimkou, kedy centrum nerozhoduje podľa tretej hlavy druhej časti, tvorí § 24e zákona č. 327/2005 Z. z., pri výklade ktorého vznikajú často nejasnosti.“
+  >
+  > „Jeho účelom malo byť podľa zákonodarcu odstránenie a vyriešenie negatívneho kompetenčného konfliktu medzi súdom a centrom, ktorý nastal v súvislosti s odstránením dvojkoľajnosti v priznávaní náhrady trov právneho zastúpenia osoby v materiálnej núdzi.“
+- *NS SR* [3Sžo/51/2016](https://obcan.justice.sk/content/public/item/56bc76db-815d-4dd3-9d2d-51a937ddc846) — 23. 11. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-51-2016.md)
+  > „Z § 24e ods. 1 zákona č. 327/2005 Z. z. je zrejmé, že centrum môže rozhodovať o náhrade trov právneho zastúpenia advokáta podľa druhej hlavy, druhej časti vyhlášky č. 655/2004 Z. z. za splnenia zákonom stanovených podmienok a to, ak: 1. účastníkovi konania vznikol nárok na náhradu trov konania a 2. súd nerozhodol o náhrade trov právneho zastúpenia advokáta ustanoveného súdom do 31.12.2009, 3. advokáta odkázal na centrum 4. alebo nerozhodoval o tom vôbec napriek tomu, že advokát si riadne a včas uplatnil nárok na náhradu trov právneho zastúpenia v predmetnom konaní pred súdom.“
+  >
+  > „Nárok na náhradu trov konania vzniká účastníkovi občianskeho súdneho konania, ak bol vo veci úspešný a to na základe právoplatného rozhodnutia súdu o trovách konania. Uvedené ustanovenie preto nemožno aplikovať na prípady, keď súd oprávnenej osobe nárok na náhradu trov konania nepriznal.“
 
 #### Právna pomoc súvisiaca s oznamovaním protispoločenskej činnosti
 
@@ -552,6 +571,15 @@ Odseky 2 až 5 ukladajú povinnosti súčinnosti tretím osobám, aby centrum mo
 
 Odsek 6 ukladá spoluprácu centra a Centra pre medzinárodnoprávnu ochranu detí a mládeže pri žiadostiach vo veciach vyživovacej povinnosti, najmä výmenou informácií; súvisí s § 17 ods. 3 a § 19.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Sžk/23/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 15. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžk-23-2021.md)
+  > „Precedenčná zásada je premietnutá aj v ustanovení § 3 ods. 5 druhá veta zákona č. 71/1967 Zb. o správnom konaní (Správny poriadok) v znení neskorších predpisov (ďalej len „Správny poriadok“), podľa ktorej správne orgány dbajú o to, aby v rozhodovaní o skutkovo zhodných alebo podobných prípadoch nevznikali neodôvodnené rozdiely. Toto ustanovenie sa podľa § 25 zákona č. 327/2005 Z.z. z dôvodu subsidiarity vzťahuje aj na predmetné konanie.“
+- *NS SR* [3Sžo/31/2016](https://obcan.justice.sk/content/public/item/00610809-aef1-4ca8-bf3d-911e3b3b7a5f) — 16. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-31-2016.md)
+  > „Ako už bolo uvedené vyššie, bezúspešnosť sporu je pre potreby posúdenia žiadosti o právnu pomoc skúmaná len povrchne, nie je úlohou Centra právnej pomoci a ani súdu v správnom súdnictve ísť do hĺbky sporu, či vykonávať dokazovanie, ktoré prislúcha súdu konajúcemu o veci samej.“
+  >
+  > „Preto sa môže zaoberať len tým, čo je zrejmé, pričom má však povinnosť vyplývajúcu mu z § 25 ods. 1 zákona č. 327/2005 Z.z. a § 32, § 47 ods. 1, 3 Správneho poriadku v rámci zákonom ustanovených medzi čo najpresnejšie zistiť skutočný stav veci, z neho vyvodiť právne závery a tieto riadne odôvodniť.“
+
 ### § 25a — Prechodné ustanovenie k úpravám účinným od 1. januára 2010
 
 **Znenie predpisu:**
@@ -563,6 +591,13 @@ Ustanovenie § 25a je prechodným ustanovením k novele účinnej od 1. januára
 Na tieto konania sa použijú ustanovenia účinné od 1. januára 2010. Zákonodarca teda zvolil nepravú retroaktivitu: nová úprava sa vzťahuje aj na prebiehajúce konania, pričom úkony vykonané pred týmto dňom zostávajú zachované. Takéto riešenie je typické pre procesné predpisy, kde sa uprednostňuje jednotný postup pred zachovaním starej úpravy.
 
 Prechodné ustanovenie je obsahovo vyčerpané, keďže konania z tohto obdobia sú dávno ukončené. V texte zostáva ako súčasť konsolidovaného znenia a má význam len pri posudzovaní historických vecí. S ním súvisí § 24e, ktorý rieši odmeny advokátov ustanovených súdom podľa predpisov účinných do 31. decembra 2009.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/224/2019](https://www.nsud.sk/data/att/2d9/509591.d6480d.pdf) — 31. 8. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-224-2019.md)
+  > „Intertemporálne ustanovenie § 25a zákona č. 327/2005 Z.z. v znení neskorších predpisov reguluje vzťah medzi novou právnou úpravou a právnou úpravou, ktorá sa vzťahuje na právne vzťahy vzniknuté do 31. decembra 2009.“
+  >
+  > „Iné otázky prechodné ustanovenie nerieši a preto vo vzťahu k iným otázkam je potrebné vychádzať z princípov procesného práva. Na rozdiel od hmotného práva, v ktorom zásadne platí hmotné právo účinné v čase vzniku právnych vzťahov, v procesnom práve sa majú aplikovať procesné predpisy účinné v čase postupu súdu, pokiaľ prechodné ustanovenie nerieši postup súdu inak.“
 
 ### § 25b — Prechodné ustanovenia k úpravám účinným od 1. januára 2012
 

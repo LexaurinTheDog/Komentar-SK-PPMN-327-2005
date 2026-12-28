@@ -22,6 +22,13 @@ Text vymenúva viacero okruhov, ktoré majú v zákone osobitný režim: konania
 
 Posledná časť vety – „prispieť k predchádzaniu vzniku právnych sporov“ – zdôrazňuje preventívnu funkciu systému. Prejavuje sa v predbežnej konzultácii (§ 9), v právnom poradenstve centra pred začatím súdneho konania (§ 5b ods. 5) a v podpore mediácie (§ 4 písm. a), § 5b ods. 4, § 11a). Účelové ustanovenie má výkladový význam: pri pochybnostiach o rozsahu nároku treba voliť výklad, ktorý zodpovedá cieľu sprístupniť právne služby osobám v núdzi, no zároveň nepripustiť, aby sa verejné prostriedky použili na zjavne bezúspešné alebo šikanózne spory (§ 8).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/24/2018](https://obcan.justice.sk/content/public/item/0cd5574e-f252-478f-b4ae-381939bfaa8f) — 26. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-24-2018.md)
+  > „Kasačný súd dáva záverom do pozornosti aj ustanovenie § 1 zák. č. 327/2005 Z.z., ktorý zakotvuje účel zákona o poskytnutí právnej pomoci a ktorý je nutné považovať za interpretačné pravidlo pri výklade ostatných ustanovení zákona. Postup žalovaného, ktorý bez akéhokoľvek zdôvodnenia nezohľadnil dôkaz predložený v odvolacom konaní o poskytnutí právnej pomoci, kasačný súd aj s poukazom na adresátov rozhodnutia a účel zákona vyhodnotil ako formalistický.“
+- *NSS SR* [4Svk/26/2023](https://obcan.justice.sk/content/public/item/cb3bd43c-11b1-4301-aca5-4a54c619f032) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-26-2023.md)
+  > „Z ustanovenia § 1 zákona č. 327/2005 Z. z. vyplýva jeho účel, a to vytvoriť systém poskytovania právnej pomoci a zabezpečiť jej poskytovanie v rozsahu ustanovenom týmto zákonom fyzickým osobám, ktoré v dôsledku svojej materiálnej núdze nemôžu využívať právne služby na riadne uplatnenie a ochranu svojich práv a prispieť k predchádzaniu právnych sporov. Štát potom sám, resp. v prevažnej miere, znáša náklady za poskytnutie právnej pomoci znevýhodneným osobám. V takom prípade je viac ako vhodné stanoviť podmienky, za ktorých bude takáto forma právnej pomoci fyzickým osobám patriť, a to predovšetkým v snahe vylúčiť zneužívanie tejto právnej úpravy. Jednou z takýchto podmienok je skutočnosť, že nejde o zrejmú bezúspešnosť sporu (§ 6 ods. 1 písm. b/ zákona č. 327/2005 Z. z.).“
+
 ### § 2 — Predmet úpravy
 
 **Znenie predpisu:**
@@ -67,6 +74,13 @@ Odsek 2 určuje okruh oprávnených osôb. Vo vnútroštátnych sporoch sa práv
 Odsek 3 rozširuje osobnú pôsobnosť pre konania na súde Slovenskej republiky na základe medzinárodnej zmluvy alebo vzájomnosti vyhlásenej ministerstvom podľa zákona o medzinárodnom práve súkromnom a procesnom; ide o občanov zmluvnej strany, osoby s obvyklým pobytom na jej území a osoby, ktorých vec súvisí s ich predchádzajúcim obvyklým pobytom na Slovensku. Odsek 4 potvrdzuje, že zákon nevylučuje iné formy poskytovania právnych služieb, napríklad bezodplatné právne služby advokátov podľa zákona o advokácii alebo pomoc podľa zákona o sociálnoprávnej ochrane detí, ktoré uvádza poznámka pod čiarou.
 
 Príklad: Občianka tretieho štátu žijúca na Slovensku žiada o pomoc v pracovnoprávnom spore so slovenským zamestnávateľom. Ide o vnútroštátny spor podľa písm. a), preto jej štátne občianstvo nie je prekážkou; rozhoduje splnenie podmienok § 6 až § 8.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/10/2022](https://obcan.justice.sk/content/public/item/ccd948ad-c2df-4dbe-bfea-7ee230071830) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-10-2022.md)
+  > „Keďže zrejmá bezúspešnosť sa posudzuje ako jedna z kumulatívnych podmienok pre priznanie nároku na poskytnutie právnej pomoci, zo žiadosti musí byť prinajmenšom pochopiteľné, akej ochrany sa žiadateľ domáha, pričom táto by mala aspoň zhruba korešpondovať s korešpondovať s vymedzením kompetencie Centra na poskytovanie právnej pomoci v jednotlivých druhoch vecí/konaní uvedených v § 3 zákona č. 327/2005 Z.z.“
+- *NSS SR* [1Svk/25/2022](https://obcan.justice.sk/content/public/item/72a38f23-265e-47a1-adf8-11380e38f3f0) — 17. 2. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Svk-25-2022.md)
+  > „Po preskúmaní veci kasačný súd uvádza, že zákon č. 327/2005 Z.z. o poskytovaní právnej pomoci osobám v materiálnej núdzi a o zmene a doplnení zákona č. 586/2003 Z. z. o advokácii a o zmene a doplnení zákona č. 455/1991 Zb. o živnostenskom podnikaní (živnostenský zákon) v znení neskorších predpisov v znení zákona č. 8/2005 Z. z. (ďalej len „zákon č. 327/2005 Z.z.“) predstavuje realizáciu ústavného práva na právnu pomoc podľa čl. 47 ods. 2 Ústavy. Upravuje prioritne podmienky na poskytnutie právnej pomoci v rôznych oblastiach práva (§ 3 ods. 1 písm. a) ažd) zákona č. 327/2005 Z.z.).“
 
 ### § 4 — Vymedzenie pojmov
 
@@ -314,6 +328,17 @@ Odseky 6 a 7 obsahujú dva mechanizmy diskrečného financovania vo veciach „h
 
 Príklad: Matka s nízkym príjmom žiada o pomoc v spore o určenie otcovstva, v ktorom hrozí uplynutie lehoty. Centrum môže v rámci predbežného poskytnutia právnej pomoci (§ 11) vec okamžite prevziať samo podľa odseku 3, a až po rozhodnutí o nároku určiť na ďalšie zastupovanie advokáta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Vs/1/2021](https://obcan.justice.sk/content/public/item/3f33c8c0-1ae8-4a30-8eb8-a8c24af22439) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Vs-1-2021.md)
+  > „Centrum právnej pomoci nie je povinné preskúmať mu predloženú žiadosť o poskytnutie právnej pomoci aj v zmysle § 5b ods. 6 zák. č. 327/2005 Z. z., na základe ktorého by mohol riaditeľ po predchádzajúcom stanovisku rady rozhodnúť o úhrade peňažných prostriedkov na účely poskytnutia právnej pomoci žiadateľovi, ktorý nespĺňa podmienky na poskytnutie právnej pomoci podľa tohto zákona z prostriedkov Centra právnej pomoci, pokiaľ ide o vec hodnú osobitnej ochrany a potreby zabezpečenia prístupu k spravodlivosti, ak to žalobca v žiadosti výslovne neuvádza.“
+- *NSS SR* [10Sžk/10/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-10-2020.md)
+  > „Veľký senát z dôvodu potreby komplexného posúdenia nastolenej aplikácie ustanovenia § 5b ods. 6 zákona č. 327/2005 Z. z. považuje za potrebné vyjadriť sa k žiadanému postupu žalovaného v situácii, keď žiadateľ v samotnej žiadosti o poskytnutie právnej pomoci uvedie, že sa domáha aj postupu podľa § 5b ods. 6 zákona č. 327/2005 Z. z. V takomto prípade, pokiaľ žalovaný nebude považovať danú vec za vec hodnú osobitnej ochrany a potreby zabezpečenia prístupu k spravodlivosti, v odôvodnení svojho rozhodnutia uvedie dôvody, ktoré boli relevantné pre prijatie daného záveru a predmetnú žiadosť riaditeľovi Centra právnej pomoci predkladať nebude.“
+  >
+  > „Na strane druhej, žalovaný bude predkladať žiadosť riaditeľovi na rozhodnutie, pokiaľ“
+  >
+  > „na základe vlastného uváženia (správna úvaha) dospeje k záveru, že v prípade žiadateľa, ktorý nespĺňa podmienky na poskytnutie právnej pomoci podľa zákona č. 327/2005 Z. z. z prostriedkov centra, ide vec hodnú osobitnej ochrany a potreby zabezpečenia prístupu k spravodlivosti.“
+
 ### § 5c
 
 **Znenie predpisu:**
@@ -349,3 +374,10 @@ Odsek 2 upravuje zmenu v osobe advokáta alebo mediátora. Pri dôvodných pochy
 Ustanovenie súvisí s § 12 ods. 2: ak oprávnená osoba sama odvolá plnomocenstvo, nemá nárok na iného advokáta – výnimkou sú práve preukázaná nečinnosť alebo vzťah k protistrane. Zmena v osobe advokáta nemá vplyv na už splnenú povinnosť finančnej účasti (§ 6a ods. 4).
 
 Príklad: Určený advokát pol roka nereaguje na výzvy oprávnenej osoby a nepodal ani žalobu. Ak oprávnená osoba túto nečinnosť preukáže, centrum je povinné určiť iného advokáta.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/55/2016](https://obcan.justice.sk/content/public/item/991750d1-5cc5-4d85-b81e-0648ee1d1588) — 24. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-55-2016.md)
+  > „Centrum môže rozhodnúť o zmene advokáta, ak sú dôvodné pochybnosti o kvalite právnej pomoci alebo o poskytovaní právnej pomoci. Tieto dôvodné pochybnosti je potrebné však akýmkoľvek spôsobom preukázať. Nepostačuje len tvrdenie oprávnenej osoby. Rovnako o zmene advokáta Centrum rozhodne, ak je preukázaná nečinnosť advokáta, alebo jeho vzťah k protistrane. Tieto skutočnosti je taktiež potrebné preukázať, nepostačujú len tvrdenia oprávnenej osoby.“
+- *NS SR* [7Sžo/89/2016](https://obcan.justice.sk/content/public/item/6e68d7ab-5994-4381-9762-213e7630a4da) — 27. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-89-2016.md)
+  > „Pokiaľ teda navrhovateľ udelené plnomocenstvo odvolal skôr, ako požiadal odporcu o zmenu v osobe advokáta, nebol naplnený predpoklad odporcu na postup podľa § 5d ods. 2 zákona č. 327/2005 Z.z., teda na rozhodnutie o zmene v osobe advokáta. V takom prípade, do úvahy prichádzala výlučne aplikácia vyššie citovaného ustanovenia § 12 ods. 2 zákona č. 327/2005 Z.z., v zmysle ktorého, pokiaľ oprávnená osoba (navrhovateľ) odvolal udelené plnomocenstvo určenému advokátovi, nárok na určenie iného advokáta nemá. Zároveň citované ustanovenie v časti za bodkočiarkou upravuje výnimku z tejto zásady, podľa ktorej má navrhovateľ nárok na určenie iného advokáta, pokiaľ preukáže nečinnosť advokáta alebo jeho vzťah k protistrane.“
