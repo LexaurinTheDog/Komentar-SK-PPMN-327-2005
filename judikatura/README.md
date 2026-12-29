@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (PPMN-327-2005)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 31 rozhodnutí, 32 citácií pri 20 z 52 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 32 rozhodnutí, 33 citácií pri 21 z 52 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -36,6 +36,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 31 rozhodnutí,
 | NSS SR | [4Svk/26/2023](NSS-SR-4Svk-26-2023.md) | 30. 4. 2024 | rozsudok | § 1 | [NSS-SR-4Svk-26-2023.md](NSS-SR-4Svk-26-2023.md) |
 | NSS SR | [4Sžk/23/2021](NSS-SR-4Sžk-23-2021.md) | 15. 11. 2022 | rozsudok | § 25; § 6b | [NSS-SR-4Sžk-23-2021.md](NSS-SR-4Sžk-23-2021.md) |
 | NSS SR | [6Svk/16/2023](NSS-SR-6Svk-16-2023.md) | 27. 7. 2023 | rozsudok | § 6 | [NSS-SR-6Svk-16-2023.md](NSS-SR-6Svk-16-2023.md) |
+| NSS SR | [6Sžfk/77/2020](NSS-SR-6Sžfk-77-2020.md) | 28. 3. 2022 | rozsudok | § 24h | [NSS-SR-6Sžfk-77-2020.md](NSS-SR-6Sžfk-77-2020.md) |
 | NSS SR | [7Svk/6/2023](NSS-SR-7Svk-6-2023.md) | 31. 5. 2023 | rozsudok | § 8 | [NSS-SR-7Svk-6-2023.md](NSS-SR-7Svk-6-2023.md) |
 
 ## Starší výber judikatúry
@@ -46,6 +47,4 @@ Výber z odôvodnení rozhodnutí. Použiteľnosť na konkrétny prípad a časo
 |---|---|---|---|
 | [§ 6](../02-vnutrostatne-spory.md#jud-sk-142321) | [7Sžo/46/2016](NS-SR-7Sžo-46-2016.md) | 2017-11-23 | [PDF, s. 8](https://www.nsud.sk/data/att/6f5/647732.656cba.pdf#page=8) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (26):** § 2, § 4, § 5, § 5a, § 5aa, § 5ab, § 5ac, § 5c, § 9a, § 11a, § 16, § 18, § 19, § 21, § 23, § 24, § 24b, § 24d, § 24g, § 24i, § 24j, § 25b, § 25c, § 25d, § 26, § 27
-
-Ďalších 6 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+**Ustanovenia bez judikatúry z miestnych zdrojov (31):** § 2, § 4, § 5, § 5a, § 5aa, § 5ab, § 5ac, § 5c, § 9a, § 11a, § 14a, § 16, § 17, § 18, § 19, § 20, § 21, § 22, § 23, § 24, § 24a, § 24b, § 24d, § 24g, § 24i, § 24j, § 25b, § 25c, § 25d, § 26, § 27

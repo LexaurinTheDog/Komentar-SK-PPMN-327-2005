@@ -455,6 +455,13 @@ Odsek 4 vymedzuje obsah pomoci: zastupovanie dlžníka v konaní o oddlžení do
 
 Príklad: Dlžníčka s tromi exekúciami chce oddlženie konkurzom. V kancelárii centra osobne podpíše zmluvu o pôžičke na preddavok odmeny správcu, zaplatí správny poplatok a centrum za ňu podá návrh na vyhlásenie konkurzu. Pôžičku vráti v splátkach do dvoch rokov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžfk/77/2020](https://obcan.justice.sk/content/public/item/f992c110-3a99-4a67-971f-651973c638b3) — 28. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžfk-77-2020.md)
+  > „Treba zdôrazniť, že do procesného postupu oddlženia vstupuje fyzická osoba v zásade po dvojstupňovom predbežnom overení splnenia zákonných podmienok, najskôr prostredníctvom overenia Centrom právnej pomoci (§ 116k zákona o konkurze v spojení s § 24h ods. 1 písm. a) zákona č. 327/2005 Z. z.“
+  >
+  > „a následne rozhodovaním súdu (§ 166e ods. 1, § 167a ods. 1 a 2 a § 168a ods. 1 zákona o konkurze). Tieto procesné postupy podľa názoru kasačného súdu reálne a v podstatnej miere znižujú riziko ľahkej zneužiteľnosti právnej úpravy oddlženia podľa IV. časti zákona o konkurze.“
+
 ### § 24i
 
 **Znenie predpisu:**

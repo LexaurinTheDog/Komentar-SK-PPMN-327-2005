@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [327/2005 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2005/327/)
 
-Vyťažených bolo 32 judikatúrnych téz z 31 miestnych rozhodnutí.
+Vyťažených bolo 33 judikatúrnych téz z 32 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -143,6 +143,13 @@ Vyťažených bolo 32 judikatúrnych téz z 31 miestnych rozhodnutí.
   > „Z § 24e ods. 1 zákona č. 327/2005 Z. z. je zrejmé, že centrum môže rozhodovať o náhrade trov právneho zastúpenia advokáta podľa druhej hlavy, druhej časti vyhlášky č. 655/2004 Z. z. za splnenia zákonom stanovených podmienok a to, ak: 1. účastníkovi konania vznikol nárok na náhradu trov konania a 2. súd nerozhodol o náhrade trov právneho zastúpenia advokáta ustanoveného súdom do 31.12.2009, 3. advokáta odkázal na centrum 4. alebo nerozhodoval o tom vôbec napriek tomu, že advokát si riadne a včas uplatnil nárok na náhradu trov právneho zastúpenia v predmetnom konaní pred súdom.“
   >
   > „Nárok na náhradu trov konania vzniká účastníkovi občianskeho súdneho konania, ak bol vo veci úspešný a to na základe právoplatného rozhodnutia súdu o trovách konania. Uvedené ustanovenie preto nemožno aplikovať na prípady, keď súd oprávnenej osobe nárok na náhradu trov konania nepriznal.“
+
+### [§ 24h](03-cezhranicne-azylove-oddlzenie-zaverecne.md)
+
+- *NSS SR* [6Sžfk/77/2020](judikatura/NSS-SR-6Sžfk-77-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/f992c110-3a99-4a67-971f-651973c638b3)) — 28. 3. 2022, rozsudok, citovaná pasáž
+  > „Treba zdôrazniť, že do procesného postupu oddlženia vstupuje fyzická osoba v zásade po dvojstupňovom predbežnom overení splnenia zákonných podmienok, najskôr prostredníctvom overenia Centrom právnej pomoci (§ 116k zákona o konkurze v spojení s § 24h ods. 1 písm. a) zákona č. 327/2005 Z. z.“
+  >
+  > „a následne rozhodovaním súdu (§ 166e ods. 1, § 167a ods. 1 a 2 a § 168a ods. 1 zákona o konkurze). Tieto procesné postupy podľa názoru kasačného súdu reálne a v podstatnej miere znižujú riziko ľahkej zneužiteľnosti právnej úpravy oddlženia podľa IV. časti zákona o konkurze.“
 
 ### [§ 25 — Spoločné ustanovenia](03-cezhranicne-azylove-oddlzenie-zaverecne.md)
 
