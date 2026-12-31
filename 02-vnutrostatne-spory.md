@@ -35,6 +35,15 @@ Príklad: Žiadateľ s príjmom 1,5-násobku životného minima žaluje o vráte
 - *NSS SR* [1Svk/3/2023](https://obcan.justice.sk/content/public/item/ec54053b-573b-4519-a458-29c49e0cc9ff) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-3-2023.md)
   > „K otázke posudzovania zrejmej bezúspešnosti sporu odporcom zaujal názor aj Ústavný súd Slovenskej republiky vo svojom rozhodnutí sp. zn. II. ÚS 253/2013-24 z 25. apríla 2013, v ktorom konštatoval, že „Posudzovanie zrejmej bezúspešnosti sporu zo strany Centra právnej pomoci podľa § 6 ods. 1 písm. b/ zákona č. 327/2005 Z. z. je pritom len posúdením splnenia jednej zo zákonných podmienok na poskytnutie právnej pomoci podľa ustanovení toho osobitného právneho predpisu, ide len o formálne preskúmanie odôvodnenosti návrhu žiadateľa o poskytnutie právnej pomoci ako osoby v materiálnej núdzi, čo v žiadnom prípade nie je možné stotožniť s právnym posúdením úspechu alebo neúspechu sťažovateľa v merite veci, čo výlučne patrí do právomoci všeobecného súdu, ktorý vo veci koná.“
 
+- <a name="jud-sk-142321"></a>*NS SR* [7Sžo/46/2016](https://www.nsud.sk/data/att/6f5/647732.656cba.pdf#page=8) — 2017-11-23, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-7Sžo-46-2016.md) · Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/327/20170301.html#paragraf-6) sa líši od znenia v komentári.
+  > „Odvolací súd konštatuje, že pre naplnenie požiadavky § 6 ods. 1 písm. b/ zákona č. 327/2005 Z.z. nestačí, že zrejmú bezúspešnosť sporu nemožno vylúčiť, ale je nevyhnutné, aby bezúspešnosť sporu žiadateľa bola tak jednoznačná, že je zrejmá už na základe zbežného posúdenia veci.“
+
+  **Zrejmá bezúspešnosť sporu.** Pri rozhodovaní o právnej pomoci nestačí, že neúspech žiadateľa nemožno vylúčiť. Podľa odvolacieho súdu musí byť bezúspešnosť zjavná už pri zbežnom posúdení. Centrum môže preveriť schopnosť žiadateľa označiť dôkazy na podporu svojich tvrdení. Hodnotenie, či tieto dôkazy postačia na unesenie dôkazného bremena v spore, patrí súdu rozhodujúcemu vo veci samej. [S. 8–9](https://www.nsud.sk/data/att/6f5/647732.656cba.pdf#page=8) V tejto veci odvolací súd považoval podmienku absencie zrejmej bezúspešnosti za osvedčenú a potvrdil rozhodnutie krajského súdu.
+
+**Preukázanie príjmu pri zdravotnom postihnutí.** Žalobca nespochybnil zistenú výšku príjmov. V bodoch 13 a 14 súd nepovažoval samotné ťažké zdravotné postihnutie za náhradu príjmovej podmienky pomoci bez finančnej účasti. Hranica 1,4-násobku životného minima sa vzťahuje na znenie posudzované v roku 2018.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 27. 6. 2018, [13S/13/2018](https://obcan.justice.sk/content/public/item/1ab5fa67-87c9-4d96-8f3c-9c1a5423152e), ECLI:SK:KSTN:2018:3018200085.3.*
+
 ### § 6a — Podmienky na poskytnutie právnej pomoci s finančnou účasťou
 
 **Znenie predpisu:**
@@ -67,6 +76,10 @@ Odsek 4 určuje, komu sa platí – advokátovi, mediátorovi alebo centru podľ
   > „Odvolací súd dáva do pozornosti navrhovateľa, že odporca ako príslušný správny orgán, za účelom rozhodnutia o nároku fyzickej osoby na poskytnutie právnej pomoci musí skúmať splnenie všetkých zákonných podmienok ustanovených v právnej norme § 6 ods. 1, resp. § 6a ods. 1 zákona č. 327/2005 Z. z. a teda musí sa zaoberať aj otázkou sociálneho a materiálneho stavu žiadateľa (a spoločne posudzovaných osôb) ako jednej zo zákonných podmienok na poskytnutie právnej pomoci bez finančnej účasti, pretože bez splnenia tejto podmienky, nemožno žiadaný nárok na poskytnutie právnej pomoci priznať, hoci žiadateľ ďalšie dve podmienky splnil (§ 6 ods. 1 písm. b/ a písm. c/).“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 6a ods. 1 s inými príjmovými hranicami (1,4- až 1,6-násobok životného minima) a inou výškou finančnej účasti (20 % trov právneho zastúpenia).
 
+**Prekročenie aj druhej príjmovej hranice.** Podľa bodov 13 a 14 príjmy presahovali aj vtedy uplatnený 1,6-násobok životného minima. Všeobecný poukaz na zdravotné postihnutie preto nezaložil nárok ani na pomoc s finančnou účasťou podľa § 6a. Možnosť podľa § 6b ods. 2 súd skúmal osobitne.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 27. 6. 2018, [13S/13/2018](https://obcan.justice.sk/content/public/item/1ab5fa67-87c9-4d96-8f3c-9c1a5423152e), ECLI:SK:KSTN:2018:3018200085.3.*
+
 ### § 6b
 
 **Znenie predpisu:**
@@ -96,6 +109,10 @@ Príklad: Osamelá matka s príjmom 3-násobku životného minima čelí žalobe
 - *NSS SR* [4Sžk/23/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 15. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Sžk-23-2021.md)
   > „V tejto súvislosti kasačný súd v ďalšom konštatuje, že v ustanovení § 6b zákona č. 327/ 2005 Z.z. zákonodarca zakotvil oprávnenie žalovaného zvážiť poskytnutie bezplatnej právnej pomoci, resp. právnej pomoci s finančnou účasťou žiadateľa aj v prípadoch, ktoré prekračujú stanovené hranice podmienok upravených v § 6 a § 6a tohto zákona. Priznanie právnej pomoci na základe ustanovenia § 6b zákona je viazané na podmienky tam uvedené, pričom aj v situácii, keď tieto podmienky nastanú, vždy zostáva na vôli a posúdení správneho orgánu, či právnu pomoc na základe tohto ustanovenia žiadateľovi poskytne. Zákon tak správnemu orgánu zveril, aby sám v rámci voľnej úvahy rozhodol o poskytnutí právnej pomoci v tých prípadoch, kde je to primerané okolnostiam žiadanej právnej pomoci.“
   *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 6b; aktuálne znenie ods. 2 ustanovuje príjmové pásmo 2,1- až 4,7-násobku životného minima s finančnou účasťou 35 % a ods. 3 kritériá, na ktoré centrum prihliada.
+
+**Ako spor zasahuje do života žiadateľa.** Pri úvahe podľa odseku 2 súd v bode 15 odlíšil správne konanie pred orgánmi práce a sociálnych vecí od sporu o náhradu škody a bolestné. Pri druhom nebol vysvetlený dosah na nezávislý život ani zistený existenčný dôsledok. Súd prihliadol aj na nepovinné zastúpenie. Kasačná sťažnosť bola v konaní 8Sžk/37/2018 odmietnutá bez vecného prieskumu.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 27. 6. 2018, [13S/13/2018](https://obcan.justice.sk/content/public/item/1ab5fa67-87c9-4d96-8f3c-9c1a5423152e), ECLI:SK:KSTN:2018:3018200085.3.*
 
 ### § 7 — Posudzovanie materiálnej núdze
 
