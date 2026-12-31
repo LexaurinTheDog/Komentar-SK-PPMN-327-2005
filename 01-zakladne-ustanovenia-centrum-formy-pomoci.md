@@ -29,6 +29,10 @@ Posledná časť vety – „prispieť k predchádzaniu vzniku právnych sporov�
 - *NSS SR* [4Svk/26/2023](https://obcan.justice.sk/content/public/item/cb3bd43c-11b1-4301-aca5-4a54c619f032) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-26-2023.md)
   > „Z ustanovenia § 1 zákona č. 327/2005 Z. z. vyplýva jeho účel, a to vytvoriť systém poskytovania právnej pomoci a zabezpečiť jej poskytovanie v rozsahu ustanovenom týmto zákonom fyzickým osobám, ktoré v dôsledku svojej materiálnej núdze nemôžu využívať právne služby na riadne uplatnenie a ochranu svojich práv a prispieť k predchádzaniu právnych sporov. Štát potom sám, resp. v prevažnej miere, znáša náklady za poskytnutie právnej pomoci znevýhodneným osobám. V takom prípade je viac ako vhodné stanoviť podmienky, za ktorých bude takáto forma právnej pomoci fyzickým osobám patriť, a to predovšetkým v snahe vylúčiť zneužívanie tejto právnej úpravy. Jednou z takýchto podmienok je skutočnosť, že nejde o zrejmú bezúspešnosť sporu (§ 6 ods. 1 písm. b/ zákona č. 327/2005 Z. z.).“
 
+**Účel pomoci a podmienky jej priznania.** Súd v bode 12 spojil prístup materiálne znevýhodnených osôb k spravodlivosti s tým, že náklady nesie prevažne štát. Z účelu zákona preto nevyvodil bezpodmienečný nárok. V bodoch 13 až 15 oddelene posúdil príjmové hranice a okolnosti konkrétneho sporu.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 27. 6. 2018, [13S/13/2018](https://obcan.justice.sk/content/public/item/1ab5fa67-87c9-4d96-8f3c-9c1a5423152e), ECLI:SK:KSTN:2018:3018200085.3.*
+
 ### § 2 — Predmet úpravy
 
 **Znenie predpisu:**
